@@ -1,23 +1,11 @@
 :root {
   color-scheme: dark;
-  --bg: #0b0d10;
-  --panel: #12161b;
-  --text: #f4f6f8;
-  --muted: #9aa4ad;
   --accent: #ff6a00;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+  --panel: #14181f;
 }
 
 body {
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.5;
+  background: #0b0d10;
 }
 
 .hero {
@@ -25,12 +13,11 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 80px 24px;
+  padding: 80px 0;
   background: linear-gradient(160deg, rgba(255, 106, 0, 0.2), rgba(11, 13, 16, 0.9)), url("assets/IMG_2562.jpeg") center/cover no-repeat;
 }
 
 .hero-inner {
-  max-width: 720px;
   text-align: center;
   backdrop-filter: blur(6px);
   background: rgba(11, 13, 16, 0.6);
@@ -53,40 +40,23 @@ h1 {
 }
 
 .subhead {
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.7);
   margin-bottom: 24px;
 }
 
 .cta {
-  display: inline-block;
   background: var(--accent);
+  border-color: var(--accent);
   color: #111;
-  padding: 12px 24px;
-  border-radius: 999px;
-  text-decoration: none;
   font-weight: 600;
 }
 
 main {
-  padding: 64px 24px;
-}
-
-.gallery {
-  max-width: 1100px;
-  margin: 0 auto;
+  padding: 64px 0;
 }
 
 .section-head {
   margin-bottom: 24px;
-}
-
-.section-head h2 {
-  font-size: 28px;
-  margin-bottom: 8px;
-}
-
-.section-head p {
-  color: var(--muted);
 }
 
 .grid {
@@ -144,13 +114,13 @@ main {
   right: 24px;
   font-size: 32px;
   background: transparent;
-  color: var(--text);
+  color: white;
   border: none;
   cursor: pointer;
 }
 
 .footer {
   text-align: center;
-  padding: 32px 24px 48px;
-  color: var(--muted);
+  padding: 32px 0 48px;
+  color: rgba(255, 255, 255, 0.6);
 }
